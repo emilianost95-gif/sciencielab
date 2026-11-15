@@ -27,3 +27,7 @@ npm run check    # tipos + tests + build
 Stack: React 19, Vite 7, TypeScript estricto, Tailwind 4, Canvas 2D/SVG, Web Audio API, zod. Ver `docs/PLAN_TECNICO.md` para la auditoría, la arquitectura y los modelos científicos.
 
 El build usa rutas relativas y `HashRouter`, así que `dist/` se puede publicar en cualquier hosting estático.
+
+## Publicación
+
+Cada push a `main` ejecuta `.github/workflows/deploy.yml`: corre los tests, compila y publica en GitHub Pages (https://emilianost95-gif.github.io/sciencielab/). Requiere una vez **Settings → Pages → Source: GitHub Actions**.
